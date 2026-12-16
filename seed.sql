@@ -1,0 +1,11 @@
+USE skillnest
+
+INSERT INTO category (categories) VALUES
+('MATHS'),
+('PHYSIQUE'),
+('PHYLOSOPHIE'),
+('LOGISTICS'),
+('PROGRAMMATION'),
+('COMMUNICATION');
+
+INSERT INTO cours (niveaux) VALUES

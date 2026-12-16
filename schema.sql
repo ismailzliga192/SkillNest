@@ -11,12 +11,12 @@ CREATE TABLE category (
 
 CREATE TABLE cours (
     id INT PRIMARY KEY AUTO_INCREMENT,
-    title VARCHAR(50) NOT NULL,
+    title VARCHAR(50) NOT NULL UNIQUE,
     description VARCHAR(40),
     formateur VARCHAR(50) NOT NULL,
     niveau ENUM('debutant','intermediaire','avance'),
     langue ENUM('fr','ar','en') DEFAULT 'fr',
-    duree_heure TIME
+    duree_heure TIME CHECK (duree_heure > 0)
    
 );
 

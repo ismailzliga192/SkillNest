@@ -10,7 +10,7 @@ INSERT INTO category (nom) VALUES
 
 INSERT INTO cours(title, formateur, niveau, langue, duree_heure, prix, note_facultative, nombre_inscrits, etat, date_publication, category_id) VALUES
 ('HTML & CSS',                  'YASSINE',           'debutant',      'fr', 4.00,  0.00,   4.6,  320, 'publie',    '2026-01-12 09:00:00', 5),
-('JavaScript Vanilla',          'YASSINE',           'intermediaire', 'fr', 12.00, 349.00, 4.5,  210, 'publie',    '2026-02-03 10:00:00', 5),
+('JavaScript ',          'YASSINE',           'intermediaire', 'fr', 12.00, 349.00, 4.5,  210, 'publie',    '2026-02-03 10:00:00', 5),
 ('Python pour debutants',       'Achraf',            'debutant',      'en', 8.00,  0.00,   4.4,  410, 'publie',    '2026-02-20 14:00:00', 5),
 ('Algebre de base',             'Achraf',            'debutant',      'fr', 6.00,  199.00, 4.3,  150, 'publie',    '2026-03-05 09:30:00', 1),
 ('Analyse et limites',          'Nadia Benani',      'intermediaire', 'fr', 10.00, 299.00, 4.2,  95,  'publie',    '2026-03-18 11:00:00', 1),

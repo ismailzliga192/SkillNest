@@ -15,3 +15,7 @@ INSERT INTO cours(title, formateur, niveau, langue, duree_heure, prix, note_facu
 -- SELECT title FROM cours WHERE id = 4;
 -- DELETE FROM cours WHERE id = 4;
 
+
+-- 1451 : on supprime un parent qui a encore des enfants.
+-- 3819 : un check est violé, son nom apparait dans le message.
+-- 1062 : la valeur d une colonne unique existe deja. avec nom par exemple est un doublon de nom.
